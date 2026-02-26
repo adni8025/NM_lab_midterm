@@ -1,0 +1,122 @@
+{
+  "addresses": {
+    "R1": {
+      "ipv4": {
+        "FastEthernet1/0": [
+          "10.0.1.1"
+        ]
+      },
+      "ipv6": {
+        "FastEthernet1/0": [
+          "2001:db8:1:1::1",
+          "fe80::c801:31ff:fea2:1c"
+        ]
+      }
+    },
+    "R2": {
+      "ipv4": {
+        "FastEthernet1/0": [
+          "10.0.1.2"
+        ],
+        "FastEthernet0/0": [
+          "10.0.2.51"
+        ]
+      },
+      "ipv6": {
+        "FastEthernet0/0": [
+          "2001:db8:2:2:c802:31ff:feb1:0",
+          "fe80::c802:31ff:feb1:0"
+        ]
+      }
+    },
+    "R3": {
+      "ipv4": {
+        "FastEthernet0/0": [
+          "10.0.2.52"
+        ]
+      },
+      "ipv6": {
+        "FastEthernet0/0": [
+          "2001:db8:2:2:c803:31ff:fec0:0",
+          "fe80::c803:31ff:fec0:0"
+        ]
+      }
+    },
+    "R4": {
+      "ipv4": {
+        "FastEthernet0/0": [
+          "10.0.2.53"
+        ],
+        "FastEthernet1/0": [
+          "192.0.2.1"
+        ]
+      },
+      "ipv6": {
+        "FastEthernet0/0": [
+          "2001:db8:2:2::1",
+          "fe80::c804:31ff:fecf:0"
+        ]
+      }
+    },
+    "R5": {
+      "ipv4": {
+        "FastEthernet0/0": [
+          "10.0.2.5"
+        ]
+      },
+      "ipv6": {
+        "FastEthernet0/0": [
+          "2001:db8:2:2:c805:31ff:fefc:0",
+          "fe80::c805:31ff:fefc:0"
+        ]
+      }
+    }
+  },
+  "interface_status": {
+    "R1": {
+      "FastEthernet0/0": "down",
+      "FastEthernet1/0": "up",
+      "FastEthernet1/1": "down",
+      "FastEthernet2/0": "down",
+      "FastEthernet2/1": "down",
+      "GigabitEthernet3/0": "down",
+      "Null0": "up"
+    },
+    "R2": {
+      "FastEthernet0/0": "up",
+      "FastEthernet1/0": "up",
+      "FastEthernet1/1": "down",
+      "FastEthernet2/0": "down",
+      "FastEthernet2/1": "down",
+      "GigabitEthernet3/0": "down",
+      "Null0": "up"
+    },
+    "R3": {
+      "FastEthernet0/0": "up",
+      "FastEthernet1/0": "up",
+      "FastEthernet1/1": "down",
+      "FastEthernet2/0": "down",
+      "FastEthernet2/1": "down",
+      "GigabitEthernet3/0": "down",
+      "Null0": "up"
+    },
+    "R4": {
+      "FastEthernet0/0": "up",
+      "FastEthernet1/0": "up",
+      "FastEthernet1/1": "down",
+      "FastEthernet2/0": "down",
+      "FastEthernet2/1": "down",
+      "GigabitEthernet3/0": "down",
+      "Null0": "up"
+    },
+    "R5": {
+      "FastEthernet0/0": "up",
+      "FastEthernet1/0": "down",
+      "FastEthernet1/1": "down",
+      "FastEthernet2/0": "down",
+      "FastEthernet2/1": "down",
+      "GigabitEthernet3/0": "down",
+      "Null0": "up"
+    }
+  }
+}
